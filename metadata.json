@@ -1,0 +1,5 @@
+{
+  "name": "PharmaLocate AI",
+  "description": "A sophisticated tool for hospital pharmacy staff to instantly locate drug storage codes (UD, First Day) from Excel files, enhanced with Gemini AI for drug information.",
+  "requestFramePermissions": []
+}
